@@ -6,7 +6,6 @@ app = Flask(__name__)
 chamados = []
 proximo_id = 1
 
-
 @app.get("/")
 def inicio():
     return {
@@ -45,8 +44,8 @@ def listar_chamados():
 @app.get("/chamados/<int:chamado_id>")
 def get_chamado_by_id(chamado_id):
     #Retorna um Chamado Especifico pelo ID
-    return { 
-        "id" : chamado_id
-        "titulo": "Impressora com Problema"
-        "Status": "Aberto"
-    }
+    for chamado in chamados
+        if chamado["id"] == chamado_id
+            return chamado, 200
+
+    return {"mensagem" : "Chamado não Encontrado"}, 404
