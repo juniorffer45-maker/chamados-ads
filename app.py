@@ -5,6 +5,7 @@ app = Flask(__name__)
 #Variaveis para Salvamento - Temporario
 chamados = []
 proximo_id = 1
+status = "aberto"
 
 @app.get("/")
 def inicio():
@@ -23,6 +24,9 @@ def create_chamado():
 
     #Atribui uma Identificação ao Chamado
     chamado["id"] = proximo_id
+
+    #Atribui uma Identificação ao Chamado
+    chamado["status"] = status
     
     #Adiciona o Chamado a Lista Geral
     chamados.append(chamado)
@@ -31,8 +35,9 @@ def create_chamado():
     proximo_id += 1
 
     return {
-        "message": "Chamado Criado"
-        "chamado": chamado
+        "message": "Chamado Criado",
+        "chamado": chamado,
+        "status": "aberto"
     }, 200
 
 @app.get("/chamados")
@@ -44,8 +49,8 @@ def listar_chamados():
 @app.get("/chamados/<int:chamado_id>")
 def get_chamado_by_id(chamado_id):
     #Retorna um Chamado Especifico pelo ID
-    for chamado in chamados
-        if chamado["id"] == chamado_id
+    for chamado in chamados:
+        if chamado["id"] == chamado_id:
             return chamado, 200
 
     return {"mensagem" : "Chamado não Encontrado"}, 404
