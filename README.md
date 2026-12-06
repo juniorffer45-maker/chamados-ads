@@ -33,4 +33,15 @@ Para ter acesso a Lista Geral de Chamados, crie um request GET copie a URL criad
 
 Para buscar uma requisição pelo seu ID, crie um request GET copie a URL criada pelo Codespace, adicione `/chamados/(O numero do ID)`
 
+## Documentação e Testes Manuais da API
+Inicialmente, é necessario baixar a biblioteca Flasgger no seu sistema
+
+Para isso, no terminal, digite `"uv add flasgger"`
+
+Para ter acesso a documentação Flasgger da API, no Codespace digite após a URL criada pelo sistema `"/apidocs/"`
+
+No VsCode, após a URL, digite `"/apidocs"`
+
+Para ter acesso ao registro dos testes manuais, clique em TESTES.md, no presente repositorio
+
 Nota* - O Ambiente Virtual está nomeado com o nome do presente repositório
