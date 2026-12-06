@@ -1,6 +1,7 @@
 ## 1 - Listagem sem registros	
 Ao iniciar a rota listar_chamados() sem a criação previa de um chamado, a mesma retornou uma lista vazia []
 
+
 ## 2	Cadastrar dois chamados diferentes	201 em ambos, com IDs distintos e status inicial aberto.
 Ao usar a rota create_chamados() a mesma retornou o codigo 201 e os chamados criados, com IDs diferentes e o status inicial como "aberto"
 
