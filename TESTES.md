@@ -7,6 +7,10 @@ Ao iniciar a rota listar_chamados() sem a criação previa de um chamado, a mesm
 ## 2	Cadastrar dois chamados diferentes	201 em ambos, com IDs distintos e status inicial aberto.
 Ao usar a rota create_chamados() a mesma retornou o codigo 201 e os chamados criados, com IDs diferentes e o status inicial como "aberto". O Resultado foi o esperado.
 
+<img width="1920" height="339" alt="Captura de Tela (19)" src="https://github.com/user-attachments/assets/f0d26285-63c3-4db1-8ebe-23b457b1debd" />
+
+<img width="1920" height="390" alt="Captura de Tela (3)" src="https://github.com/user-attachments/assets/291bfae4-bceb-4666-be96-265e8954d185" />
+
 ## 3	Listar os chamados	Os dois registros cadastrados.
 Ao usar a rota listar_chamados() após a criação de um chamado, a mesma retornou o codigo 200 e a lista com os chamados criados. O resultado foi o esperado
 
