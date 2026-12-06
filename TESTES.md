@@ -1,5 +1,5 @@
 ## 1 - Listagem sem registros	
-Ao iniciar a rota listar_chamados() sem a criação previa de um chamado, a mesma retornou uma lista vazia []. O resultado foi o esperado
+Ao iniciar a rota listar_chamados() sem a criação previa de um chamado, a mesma retornou o código 200 e uma lista vazia []. O resultado foi o esperado
 
 <img width="1920" height="226" alt="Captura de Tela (2)" src="https://github.com/user-attachments/assets/017d6a20-6ddc-4386-8ea4-66837ebf6e93" />
 
@@ -18,7 +18,7 @@ Ao usar a rota listar_chamados() após a criação de um chamado, a mesma retorn
 
 
 ## 4	Consultar cada chamado pelo ID 200 e os dados correspondentes.
-Ao usar a rota get_chamado_by_ID() a mesma retornou cada chamado pelo seu numero de ID. O resultado foi o esperado
+Ao usar a rota get_chamado_by_ID() a mesma retornou cada chamado pelo seu numero de ID, com o código 200. O resultado foi o esperado
 
 <img width="1201" height="207" alt="Captura de Tela (7)" src="https://github.com/user-attachments/assets/cf305c37-41af-4f8a-9567-fab8b0b1abbb" />
 
