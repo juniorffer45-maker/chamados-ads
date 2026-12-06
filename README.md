@@ -38,7 +38,7 @@ Inicialmente, é necessario baixar a biblioteca Flasgger no seu sistema
 
 Para isso, no terminal, digite `"uv add flasgger"`
 
-Para ter acesso a documentação Flasgger da API, no Codespace digite após a URL criada pelo sistema `"/apidocs/"`
+Para ter acesso a documentação Flasgger da API, no Codespace digite `"/apidocs/"`, após a URL criada pelo sistema 
 
 No VsCode, após a URL, digite `"/apidocs"`
 
