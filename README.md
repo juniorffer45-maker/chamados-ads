@@ -63,6 +63,7 @@ Antes de começar, certifique-se de ter instalado em sua máquina:
 
 * [Git](https://git-scm.com)
 * [uv](https://astral.sh) (ou Python 3.12+ com `pip`)
+* [VsCode](https://code.visualstudio.com/)
 
 ---
 
