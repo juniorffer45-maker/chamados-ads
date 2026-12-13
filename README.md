@@ -54,7 +54,7 @@ API RESTful desenvolvida em Python com **Flask**, **SQLite** e documentação in
 * **SQLite3** (banco de dados relacional)
 * **uv** (gerenciador de pacotes e ambientes virtuais)
 * **VsCode** (Editor de Código) ou utilize o próprio **Codespace** no GitHub
-* * **SQLite Viewer** (extenção no **VsCode**)
+* **SQLite Viewer** (extenção no **VsCode**)
 ---
 
 ## Pré-requisitos
