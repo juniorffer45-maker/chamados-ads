@@ -8,7 +8,7 @@ Aldemir Ferreira da Silva Júnior | Matricula: 2025012892
 Construir e criar uma de API que atue com a função de Chamados de Suporte.
 
 
-## Como executar
+## Como executar(no Codespace)
 Para inicializar a aplicação, no terminal, digite o comando `"uv sync"`. Isso irá instalar todas as bibliotecas e funções necessárias para o funcionamento da aplicação, além de abrir automaticamente o Ambiente Virtual (.venv)
 
 Para executar, digite `"uv run flask --app app run --host=0.0.0.0 --port=5000"` ou `"flask run"` no terminal
@@ -53,7 +53,8 @@ API RESTful desenvolvida em Python com **Flask**, **SQLite** e documentação in
 * **Flasgger** (documentação Swagger UI)
 * **SQLite3** (banco de dados relacional)
 * **uv** (gerenciador de pacotes e ambientes virtuais)
-
+* **VsCode** (Editor de Código) ou utilize o próprio **Codespace** no GitHub
+* * **SQLite Viewer** (extenção no **VsCode**)
 ---
 
 ## Pré-requisitos
@@ -67,7 +68,7 @@ Antes de começar, certifique-se de ter instalado em sua máquina:
 
 ## Como Executar o Projeto
 
-### 1. Clonar o repositório
+### 1. Clonar o repositório(Caso use o VsCode)
 
 ```bash
 git clone <URL_DO_SEU_REPOSITORIO>
@@ -105,7 +106,15 @@ A API estará disponível em: `http://127.0.0.1:5000`
 
 Com o servidor em execução, acesse a interface interativa do Swagger no navegador para visualizar e testar todas as rotas:
 
-👉 `http://127.0.0.1:5000/apidocs/`
+`http://127.0.0.1:5000/apidocs`
+
+No Codespace use:
+
+`http://127.0.0.1:5000/apidocs/`
+
+## Acesso a planilha do Banco de Dados
+
+Para ter acesso a planilha do Banco de Dados, use a extensão SQLite Viewer do arquivo "chamados_sqlite"
 
 ---
 
